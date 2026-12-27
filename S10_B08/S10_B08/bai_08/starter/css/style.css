@@ -1,0 +1,31 @@
+/* Xe Đạp Căm Sáng - phần chung (có sẵn) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Lexend, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #22313f;
+  background-color: #f7f5f0;
+}
+
+h1,
+h2,
+h3 {
+  color: #0d6e5f;
+}
+
+main {
+  padding: 24px 16px;
+}
+
+footer {
+  padding: 16px;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Phần bài làm: viết tiếp từ đây */
